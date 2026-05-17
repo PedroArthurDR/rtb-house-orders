@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f1f7;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  max-width: 980px;
+  min-height: 620px;
+  margin: 32px auto;
+  background: #fff;
+  border: 1px solid #d7c3e5;
+}
+
+.topbar {
+  height: 44px;
+  background: #7b1399;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #ff3333;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  min-width: 86px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid #fff;
+  border-radius: 3px;
+  padding: 4px 16px;
+  font-size: 13px;
+}
+
+nav a.router-link-active {
+  background: #fff;
+  color: #7b1399;
+}
+
+main {
+  padding: 18px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 26px;
+  font-weight: normal;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.summary-card {
+  border: 1px solid #b58cc8;
+  padding: 10px;
+  text-align: center;
+}
+
+.summary-card small {
+  display: block;
+  color: #555;
+  font-size: 12px;
+}
+
+.summary-card strong {
+  display: block;
+  margin-top: 4px;
+  color: #7b1399;
+  font-size: 18px;
+}
+
+.filters {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  border: 1px solid #aaa;
+  padding: 7px;
+  border-radius: 3px;
+  background: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  background: #7b1399;
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+  font-weight: normal;
+}
+
+th,
+td {
+  border: 1px solid #9b78ad;
+  padding: 8px;
+}
+
+tbody tr:nth-child(even) {
+  background: #e8d8f2;
+}
+
+.retargeting-card {
+  border: 1px dashed #b58cc8;
+  background: #faf6fc;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.retargeting-card small {
+  display: block;
+  color: #7b1399;
+  margin-bottom: 4px;
+}
+
+.retargeting-card strong {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.retargeting-card button {
+  background: #7b1399;
+  color: #fff;
+  border: 0;
+  border-radius: 3px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.info-card {
+  border: 1px solid #d8c6e8;
+  padding: 16px;
+  line-height: 1.5;
+}
+
+.message {
+  border: 1px solid #d8c6e8;
+  padding: 16px;
+  background: #faf6fc;
+}
+
+.error {
+  color: #b00020;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 720px;
+  background: #fff;
+  border: 1px solid #b58cc8;
+  padding: 18px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.modal-header button {
+  background: #7b1399;
+  color: #fff;
+  border: 0;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.modal-card p {
+  margin: 0 0 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 800px) {
+  .app {
+    margin: 0;
+    border: 0;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}
